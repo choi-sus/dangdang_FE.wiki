@@ -3,7 +3,7 @@
   <img width='70%' src='https://user-images.githubusercontent.com/97425636/161515470-0888cf20-6adb-446e-b05b-362a2a292b31.PNG'>
 </p>
 
-## 📎관련 링크 바로가기
+## 📍 관련 링크 바로가기
 - 사이트 바로가기 : https://denground.com
 - 프론트엔드 GitHub Repository : https://github.com/choi-sus/dangdang_FE
 - 백엔드 GitHub Respository : https://github.com/spirit-B/dangdang_BE
@@ -11,12 +11,12 @@
 
 <br>
 
-## 📣프로젝트 기간
+## 🗓 프로젝트 기간
 2월25일~4월8일(6주)
 
 <br>
 
-## 🤩팀원소개
+## 🧚팀원소개
 
 | Name     | GitHub                             | Position  |
 | -------- | ---------------------------------- | --------- |
