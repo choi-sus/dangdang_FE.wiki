@@ -23,7 +23,7 @@
 
 <br>
 
- ### 배포 파일 업데이트 후 "Uncaught SyntaxError: Unexpected token '<' " 오류
+ ### 배포 파일 업데이트 오류
 >  +  AWS S3, Route53, CloudFront를 이용해 https로 배포 완료한 후, 업데이트 된 부분을 재배포를 하는 과정에서 변경사항이 즉시 반영이 되지 않는 문제가 발생하였다.
 > + CloudFront로 배포되는 파일의 캐시가 24시간 동안 유지기 때문에 발생하는 문제였다. 새로 업데이트되는 파일이 바로바로 적용되게 하기위해 무효화 설정으로 캐시를 무효화하자, 재배포 부분이 반영이 되었다.
 > + 그러나 두번째 문제가 발생했다. 재배포한 직후 접속하자 하얀 화면이 나왔고, console에는  "Uncaught SyntaxError: Unexpected token '<' " 이라는 오류가 발생했다.
