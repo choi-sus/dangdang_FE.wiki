@@ -6,7 +6,7 @@
 <br>
 
 
-## 📌 바로가기
+## 관련 링크 바로가기
 - 사이트 바로가기 : https://denground.com
 - 프론트엔드 GitHub Repository : https://github.com/choi-sus/dangdang_FE
 - 백엔드 GitHub Respository : https://github.com/spirit-B/dangdang_BE
@@ -31,4 +31,5 @@
 | 심호선     | -                                  | 디자인     |
 | 엄세희     | -                                  | 디자인     |
 
-<br />
+<br>
+<br>
