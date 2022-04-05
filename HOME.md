@@ -3,8 +3,6 @@
 <p align='center'>
   <img width='70%' src='https://user-images.githubusercontent.com/97425636/161515470-0888cf20-6adb-446e-b05b-362a2a292b31.PNG'>
 </p>
-<br>
-
 
 ## 관련 링크 바로가기
 - 사이트 바로가기 : https://denground.com
