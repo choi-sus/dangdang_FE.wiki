@@ -1,3 +1,4 @@
+# 산책이 똑똑해지는 순간, 댕댕한바퀴
 <p align='center'>
   <img width='70%' src='https://user-images.githubusercontent.com/97425636/161515470-0888cf20-6adb-446e-b05b-362a2a292b31.PNG'>
 </p>
