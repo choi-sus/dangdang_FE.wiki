@@ -18,7 +18,7 @@
 
 ## 🃏 팀원소개
 
-| Name     | GitHub                             | Position  |
+| Name     | GitHub & email                     | Position  |
 | -------- | ---------------------------------- | --------- |
 | 최연서🔰   | https://github.com/choi-sus        | 프론트엔드   |
 | 정혜인     | https://github.com/h-cir           | 프론트엔드  |
@@ -26,7 +26,7 @@
 | 나기탁     | https://github.com/nagitak         | 백엔드     |
 | 이동주     | https://github.com/DZOOOOO         | 백엔드     |
 | 심호선     | -                                  | 디자인     |
-| 엄세희     | -                                  | 디자인     |
+| 엄세희     | ltqmmt.sh@gmail.com                | 디자인     |
 
 <br>
 <br>
