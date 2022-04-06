@@ -25,7 +25,7 @@
 | 반장훈🔰   | https://github.com/spirit-B        | 백엔드     |
 | 나기탁     | https://github.com/nagitak         | 백엔드     |
 | 이동주     | https://github.com/DZOOOOO         | 백엔드     |
-| 심호선     | -                                  | 디자인     |
+| 심호선     | simho763@naver.com                 | 디자인     |
 | 엄세희     | ltqmmt.sh@gmail.com                | 디자인     |
 
 <br>
